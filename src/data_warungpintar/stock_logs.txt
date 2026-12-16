@@ -1,0 +1,5 @@
+16/12/2026, 20.38.04|Beras Putih 5kg|KELUAR|1|Penjualan Kasir
+16/12/2026, 20.38.04|Nasi Rames Spesial|KELUAR|1|Penjualan Kasir
+16/12/2026, 20.38.04|Sabun Mandi Cair|KELUAR|1|Penjualan Kasir
+16/12/2026, 20.38.04|Es Teh Manis|KELUAR|1|Penjualan Kasir
+16/12/2026, 20.38.04|Kopi Susu Gula Aren|KELUAR|1|Penjualan Kasir

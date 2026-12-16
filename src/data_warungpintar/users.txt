@@ -1,0 +1,5 @@
+admin|admin@warungpintar.id|pbkdf2:120000:7PzI7Xljgj1ZBI0v9NRV8w==:JaltiUJk5qvUnA9UkIwY/RxYbFjFccAKfe96cinB+zc=
+nasi|nasi@warungpintar.id|pbkdf2:120000:JiTvMxXDXTHD7bk96c6ujg==:kFnTSqv2eV1WtCNK7dLe2bwA7GiC0NjAe4LEY8TwG/A=
+farros|-|pbkdf2:120000:5n0MKOj55FfpNCpFNN0nvg==:2NMfTIW061QUWnONrT6hmnX0na0M8G4oHyjCPOo3UwQ=
+yazid|-|pbkdf2:120000:E+SGDgx9GChJIT9MLvT6kQ==:Sp7/RaTZFU7h4hMJeTnNY5Ii81Kbi4aN23aOGjDxtUE=
+ghalib|-|pbkdf2:120000:za4ICyTPohoE+ZhcedXjZg==:iscvrBXm2l1XsBbIpHGFT0/dGB0xZzDpVG6iCHwr4sM=

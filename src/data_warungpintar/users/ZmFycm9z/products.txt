@@ -1,0 +1,6 @@
+PRD-001|Nasi Rames Spesial|Makanan|7800.0|12000.0|16|-
+PRD-002|Permen Buah|Makanan|800.0|1000.0|143|-
+PRD-003|Beras Putih 5kg|Dapur|62000.0|75000.0|5|-
+PRD-004|Sabun Mandi Cair|Lainnya|3400.0|5000.0|6|-
+PRD-005|Es Teh Manis|Minuman|2500.0|5000.0|0|-
+PRD-006|Kopi Susu Gula Aren|Minuman|6000.0|10000.0|13|-

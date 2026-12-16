@@ -1,0 +1,2 @@
+5134513031|16/12/2026, 09.15.10|ghalib|Nasi Rames Spesial x2, Permen Buah x2|26000.0|false|0.0|26000.0|17200.0|8800.0|Cash|30000.0|4000.0
+4123940031|16/12/2026, 11.30.40|ghalib|Beras Putih 5kg x1, Es Teh Manis x2|85000.0|false|0.0|85000.0|67000.0|18000.0|QRIS|85000.0|0.0
